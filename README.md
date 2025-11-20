@@ -5,7 +5,7 @@
 ## 설치 및 실행 방법
 ```
 # 저장소 클론
-git clone https://github.com/username/project.git
+git clone https://github.com/kmk0304/shop
 cd project
 
 # 의존성 설치
