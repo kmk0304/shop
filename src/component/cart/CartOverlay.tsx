@@ -62,7 +62,7 @@ const CartOverlay = () => {
             <hr className="border-t border-gray-300" />
 
             <div className="flex justify-between items-center px-2 md:px-4 py-1.5 md:py-3">
-              <span className="text-sm md:text-lg font-bold">총 금액:</span>
+              <span className="text-sm md:text-lg font-bold">총 금액</span>
               <span className="text-sm md:text-lg text-blue-500 font-bold ">
                 {priceFormat(totalAmount)}원
               </span>

@@ -36,7 +36,7 @@ const Search = () => {
       <SearchIcon className="text-gray-500" />
       <input
         type="text"
-        placeholder="검색어를 입력하세요"
+        placeholder="상품을 검색해보세요"
         className="flex-grow px-2 py-1 border-none focus:outline-none text-xs"
         onChange={handleChange}
         value={input}
