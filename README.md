@@ -6,7 +6,7 @@
 ```
 # 저장소 클론
 git clone https://github.com/kmk0304/shop
-cd project
+cd shop
 
 # 의존성 설치
 npm install
